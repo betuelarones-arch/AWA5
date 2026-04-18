@@ -1,0 +1,332 @@
+{
+  "tickets": [
+    {
+      "id": "123",
+      "title": "Ticket 1",
+      "description": "Desc 1",
+      "status": "nuevo",
+      "priority": "low"
+    },
+    {
+      "id": "3",
+      "title": "Ticket 3",
+      "description": "Desc 3",
+      "status": "nuevo",
+      "priority": "high"
+    },
+    {
+      "id": "4",
+      "title": "Ticket 4",
+      "description": "Desc 4",
+      "status": "nuevo",
+      "priority": "low"
+    },
+    {
+      "id": "5",
+      "title": "Ticket 5",
+      "description": "Desc 5",
+      "status": "nuevo",
+      "priority": "medium"
+    },
+    {
+      "id": "6",
+      "title": "Ticket 6",
+      "description": "Desc 6",
+      "status": "nuevo",
+      "priority": "high"
+    },
+    {
+      "id": "fb385209-ad92-48b4-962d-e66a1e2bf5b1",
+      "title": "Error de autenticación",
+      "description": "No se pudo validar las credenciales del usuario",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "7e330e45-6136-46fb-b54a-9476f9d1d9c5",
+      "title": "Falla en la base de datos",
+      "description": "No se pudo conectar con el servidor de base de datos",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": "Betuel"
+    },
+    {
+      "id": "ac7ac6fe-57f9-4366-8c4d-70d488bae9a7",
+      "title": "Tiempo de espera excedido",
+      "description": "La solicitud tardó demasiado en responder",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "982f31e5-3c61-423e-832e-d5088110a085",
+      "title": "Error en API externa",
+      "description": "El servicio externo no respondió correctamente",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "bd78095e-fbdf-44f3-b7b2-c118f2553847",
+      "title": "Acceso denegado",
+      "description": "El usuario no tiene permisos para esta acción",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "a9b5dc15-b377-490d-b07b-0f8eebf6c113",
+      "title": "Error de validación",
+      "description": "Los datos enviados no cumplen con el formato requerido",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "00a6c647-06aa-4b40-b442-6994f1c4b486",
+      "title": "Archivo no encontrado",
+      "description": "El recurso solicitado no existe en el servidor",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "d576206b-5289-47de-ab12-f6ee30542205",
+      "title": "Falla en el envío de correo",
+      "description": "No se pudo enviar la notificación por email",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "b7070c87-92c8-4eea-aed2-3430b2c9d7ca",
+      "title": "Error interno del servidor",
+      "description": "Ocurrió un fallo inesperado en el sistema",
+      "status": "asignado",
+      "priority": "medium",
+      "assignedUser": "betin"
+    },
+    {
+      "id": "a31bfba8-d17f-4dc1-8099-88058af12bc2",
+      "title": "Problema de conexión",
+      "description": "No se pudo establecer conexión con el servicio",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "782f363b-249f-41a3-8a63-d99081805a83",
+      "title": "Problema de conexión",
+      "description": "No se pudo establecer conexión con el servicio",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    }
+  ],
+  "notifications": [
+    {
+      "id": "477fdd43-2e4b-4dde-9c95-06942054cfef",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "dff5058a-28bf-49f1-acf0-9238cbed6bcb"
+    },
+    {
+      "id": "30bf2679-c9d5-42e8-a2c6-e3dbffe2da20",
+      "type": "email",
+      "message": "El ticket dff5058a-28bf-49f1-acf0-9238cbed6bcb fue asignado a undefined",
+      "status": "pending",
+      "ticketId": "dff5058a-28bf-49f1-acf0-9238cbed6bcb"
+    },
+    {
+      "id": "ed94143c-49fb-468a-bf36-5f08e3a853f3",
+      "type": "email",
+      "message": "El ticket dff5058a-28bf-49f1-acf0-9238cbed6bcb fue asignado a Betuel",
+      "status": "pending",
+      "ticketId": "dff5058a-28bf-49f1-acf0-9238cbed6bcb"
+    },
+    {
+      "id": "a9b128ea-2548-4f2d-a2fd-81355b66d5b0",
+      "type": "push",
+      "message": "El ticket dff5058a-28bf-49f1-acf0-9238cbed6bcb cambió a asignado",
+      "status": "pending",
+      "ticketId": "dff5058a-28bf-49f1-acf0-9238cbed6bcb"
+    },
+    {
+      "id": "c88cff39-291e-4862-8ba7-b990227c3940",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "9293eece-adbe-4480-869b-f01f8d1ba360"
+    },
+    {
+      "id": "76f15834-9680-4abc-8816-de5000650d43",
+      "type": "email",
+      "message": "El ticket 9293eece-adbe-4480-869b-f01f8d1ba360 fue asignado a Betuel",
+      "status": "pending",
+      "ticketId": "9293eece-adbe-4480-869b-f01f8d1ba360"
+    },
+    {
+      "id": "a1e64d30-2774-41a6-9c9c-45dba9dfef05",
+      "type": "push",
+      "message": "El ticket 9293eece-adbe-4480-869b-f01f8d1ba360 cambió a asignado",
+      "status": "pending",
+      "ticketId": "9293eece-adbe-4480-869b-f01f8d1ba360"
+    },
+    {
+      "id": "e7cc215c-3325-41c6-a21f-5ecb972ab9a1",
+      "type": "email",
+      "message": "Prueba final 🚀",
+      "status": "pending",
+      "ticketId": "123"
+    },
+    {
+      "id": "359988c0-fdf0-416d-82b4-4bbed0c7f8c2",
+      "type": "email",
+      "message": "Prueba final 🚀",
+      "status": "pending",
+      "ticketId": "123"
+    },
+    {
+      "id": "44caa319-78c1-40a4-aa9e-4437426f4866",
+      "type": "email",
+      "message": "Prueba final 🚀",
+      "status": "pending",
+      "ticketId": "123"
+    },
+    {
+      "id": "112aa829-3084-45f8-b33b-ad891a723be4",
+      "type": "email",
+      "message": "Prueba final 🚀",
+      "status": "pending",
+      "ticketId": "123"
+    },
+    {
+      "id": "422ea09c-9aff-4256-b674-933d466e6c66",
+      "type": "email",
+      "message": "Prueba final 🚀",
+      "status": "pending",
+      "ticketId": "123"
+    },
+    {
+      "id": "627c7778-53af-4902-8e12-d99f2bd03b2d",
+      "type": "email",
+      "message": "Prueba final 🚀",
+      "status": "pending",
+      "ticketId": "123"
+    },
+    {
+      "id": "94c71119-c6e1-4f67-a487-0bc3f5a833f6",
+      "type": "email",
+      "message": "Prueba final 🚀",
+      "status": "pending",
+      "ticketId": "123"
+    },
+    {
+      "id": "3e28354f-8a64-42c5-bf70-5fdd6a1e0894",
+      "type": "email",
+      "message": "Prueba final 🚀",
+      "status": "pending",
+      "ticketId": "123"
+    },
+    {
+      "id": "90357f7e-c5a0-4369-90cf-9ff5d0893f13",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error de autenticación",
+      "status": "pending",
+      "ticketId": "fb385209-ad92-48b4-962d-e66a1e2bf5b1"
+    },
+    {
+      "id": "346501a6-11b4-404f-bbfa-1e8d08a2f088",
+      "type": "email",
+      "message": "Nuevo ticket creado: Falla en la base de datos",
+      "status": "pending",
+      "ticketId": "7e330e45-6136-46fb-b54a-9476f9d1d9c5"
+    },
+    {
+      "id": "03a7e41e-924c-4432-8b19-6adc9c63e2b3",
+      "type": "email",
+      "message": "Nuevo ticket creado: Tiempo de espera excedido",
+      "status": "pending",
+      "ticketId": "ac7ac6fe-57f9-4366-8c4d-70d488bae9a7"
+    },
+    {
+      "id": "de612392-50aa-4a38-99d0-aca37f115502",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error en API externa",
+      "status": "pending",
+      "ticketId": "982f31e5-3c61-423e-832e-d5088110a085"
+    },
+    {
+      "id": "8e9cfddd-5981-4187-9012-fe04a8157f92",
+      "type": "email",
+      "message": "Nuevo ticket creado: Acceso denegado",
+      "status": "pending",
+      "ticketId": "bd78095e-fbdf-44f3-b7b2-c118f2553847"
+    },
+    {
+      "id": "36fe4755-feee-4e44-a67f-a392249f65aa",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error de validación",
+      "status": "pending",
+      "ticketId": "a9b5dc15-b377-490d-b07b-0f8eebf6c113"
+    },
+    {
+      "id": "9663d4f5-e4dd-409c-92a4-96a7190b5173",
+      "type": "email",
+      "message": "Nuevo ticket creado: Archivo no encontrado",
+      "status": "pending",
+      "ticketId": "00a6c647-06aa-4b40-b442-6994f1c4b486"
+    },
+    {
+      "id": "1a082203-0b2d-4001-a579-851d143bca03",
+      "type": "email",
+      "message": "Nuevo ticket creado: Falla en el envío de correo",
+      "status": "pending",
+      "ticketId": "d576206b-5289-47de-ab12-f6ee30542205"
+    },
+    {
+      "id": "21d98670-72d8-43e4-bb4e-3bd4962b83b6",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error interno del servidor",
+      "status": "pending",
+      "ticketId": "b7070c87-92c8-4eea-aed2-3430b2c9d7ca"
+    },
+    {
+      "id": "94b5dc7c-4b98-462d-866f-4d2f75ad53a0",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema de conexión",
+      "status": "pending",
+      "ticketId": "a31bfba8-d17f-4dc1-8099-88058af12bc2"
+    },
+    {
+      "id": "7bfd6e4c-c046-407f-b31a-681c30005d79",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema de conexión",
+      "status": "pending",
+      "ticketId": "782f363b-249f-41a3-8a63-d99081805a83"
+    },
+    {
+      "id": "844a9f7a-4073-4e0a-b28a-eb48af01443d",
+      "type": "email",
+      "message": "El ticket 7e330e45-6136-46fb-b54a-9476f9d1d9c5 fue asignado a Betuel",
+      "status": "pending",
+      "ticketId": "7e330e45-6136-46fb-b54a-9476f9d1d9c5"
+    },
+    {
+      "id": "0b89a2f0-ada0-457e-b6ca-b635426a3ef4",
+      "type": "push",
+      "message": "El ticket b7070c87-92c8-4eea-aed2-3430b2c9d7ca cambió a asignado",
+      "status": "pending",
+      "ticketId": "b7070c87-92c8-4eea-aed2-3430b2c9d7ca"
+    },
+    {
+      "id": "72877a7a-ff26-4600-b3b9-a41208057fce",
+      "type": "email",
+      "message": "El ticket b7070c87-92c8-4eea-aed2-3430b2c9d7ca fue asignado a betin",
+      "status": "pending",
+      "ticketId": "b7070c87-92c8-4eea-aed2-3430b2c9d7ca"
+    }
+  ]
+}
