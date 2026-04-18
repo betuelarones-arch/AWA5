@@ -47,9 +47,21 @@ class TicketService {
     deleteTicket(id) {
         const deleted = this.repo.delete(id);
         if (!deleted) {
-            throw new Error("Ticket no encontrado");
+            const error = new Error("Ticket no encontrado");
+            error.statusCode = 404;
+            throw error;
         }
         return true;
+    }
+
+    getTicketNotifications(id) {
+        const ticket = this.repo.findById(id);
+        if (!ticket) {
+            const error = new Error("Ticket no encontrado");
+            error.statusCode = 404;
+            throw error;
+        }
+        return this.notificationService.getHistoryByTicket(id);
     }
 }
 

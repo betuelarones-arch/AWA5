@@ -36,11 +36,11 @@ exports.delete = (req, res, next) => {
     }
 };
 
-exports.getNotifications = (req, res) => {
-    const { id } = req.params;
-    const ticket = service.repo.findById(id);
-    if (!ticket) return res.status(404).json({ error: "Ticket no encontrado" });
-
-    const history = service.notificationService.getHistoryByTicket(id);
-    res.status(200).json(history);
+exports.getNotifications = (req, res, next) => {
+    try {
+        const history = service.getTicketNotifications(req.params.id);
+        res.status(200).json(history);
+    } catch (err) {
+        next(err);
+    }
 };
